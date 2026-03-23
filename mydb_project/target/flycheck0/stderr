@@ -1,0 +1,149 @@
+   0.079847000s  INFO prepare_target{force=false package_id=benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark) target="benchmark"}: cargo::core::compiler::fingerprint: fingerprint error for benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark)/Check { test: false }/TargetInner { name: "benchmark", doc: true, ..: with_path("/Users/rahulpahuja/Downloads/mydb_project/benchmark/src/main.rs", Edition2021) }
+   0.080303917s  INFO prepare_target{force=false package_id=benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark) target="benchmark"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/rahulpahuja/Downloads/mydb_project/target/debug/.fingerprint/benchmark-2f0ae5a38d7468ec/bin-benchmark`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.107327084s  INFO prepare_target{force=false package_id=mydb-core v1.1.0 (/Users/rahulpahuja/Downloads/mydb_project/core) target="mydb_core"}: cargo::core::compiler::fingerprint: fingerprint error for mydb-core v1.1.0 (/Users/rahulpahuja/Downloads/mydb_project/core)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("mydb_core", ["lib"], "/Users/rahulpahuja/Downloads/mydb_project/core/src/lib.rs", Edition2021) }
+   0.107487625s  INFO prepare_target{force=false package_id=mydb-core v1.1.0 (/Users/rahulpahuja/Downloads/mydb_project/core) target="mydb_core"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/rahulpahuja/Downloads/mydb_project/target/debug/.fingerprint/mydb-core-565330a829499cb6/lib-mydb_core`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: std::rt::lang_start_internal
+  17: _main
+   0.110171125s  INFO prepare_target{force=false package_id=benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark) target="benchmark"}: cargo::core::compiler::fingerprint: fingerprint error for benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark)/Check { test: true }/TargetInner { name: "benchmark", doc: true, ..: with_path("/Users/rahulpahuja/Downloads/mydb_project/benchmark/src/main.rs", Edition2021) }
+   0.110178459s  INFO prepare_target{force=false package_id=benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark) target="benchmark"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/rahulpahuja/Downloads/mydb_project/target/debug/.fingerprint/benchmark-a5f7631706723867/test-bin-benchmark`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.110338500s  INFO prepare_target{force=false package_id=benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark) target="scaling_perf"}: cargo::core::compiler::fingerprint: fingerprint error for benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark)/Check { test: false }/TargetInner { name: "scaling_perf", doc: true, ..: with_path("/Users/rahulpahuja/Downloads/mydb_project/benchmark/src/scaling_perf.rs", Edition2021) }
+   0.110343167s  INFO prepare_target{force=false package_id=benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark) target="scaling_perf"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/rahulpahuja/Downloads/mydb_project/target/debug/.fingerprint/benchmark-bfa0b2ad61357049/bin-scaling_perf`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.110487750s  INFO prepare_target{force=false package_id=benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark) target="scaling_perf"}: cargo::core::compiler::fingerprint: fingerprint error for benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark)/Check { test: true }/TargetInner { name: "scaling_perf", doc: true, ..: with_path("/Users/rahulpahuja/Downloads/mydb_project/benchmark/src/scaling_perf.rs", Edition2021) }
+   0.110492000s  INFO prepare_target{force=false package_id=benchmark v1.0.0 (/Users/rahulpahuja/Downloads/mydb_project/benchmark) target="scaling_perf"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/rahulpahuja/Downloads/mydb_project/target/debug/.fingerprint/benchmark-dff82bfd4bbb2cda/test-bin-scaling_perf`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.110745875s  INFO prepare_target{force=false package_id=mydb-core v1.1.0 (/Users/rahulpahuja/Downloads/mydb_project/core) target="mydb_core"}: cargo::core::compiler::fingerprint: fingerprint error for mydb-core v1.1.0 (/Users/rahulpahuja/Downloads/mydb_project/core)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("mydb_core", ["lib"], "/Users/rahulpahuja/Downloads/mydb_project/core/src/lib.rs", Edition2021) }
+   0.110751209s  INFO prepare_target{force=false package_id=mydb-core v1.1.0 (/Users/rahulpahuja/Downloads/mydb_project/core) target="mydb_core"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/rahulpahuja/Downloads/mydb_project/target/debug/.fingerprint/mydb-core-78cfb5f6b28cb38a/test-lib-mydb_core`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+    Checking mydb-core v1.1.0 (/Users/rahulpahuja/Downloads/mydb_project/core)
+error: could not compile `mydb-core` (lib) due to 7 previous errors; 1 warning emitted
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `mydb-core` (lib test) due to 7 previous errors; 1 warning emitted

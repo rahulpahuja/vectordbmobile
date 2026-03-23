@@ -1,0 +1,11 @@
+[package]
+name = "benchmark"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+mydb-core = { path = "../core" }
+
+[[bin]]
+name = "scaling_perf"
+path = "src/scaling_perf.rs"
